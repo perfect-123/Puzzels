@@ -1,7 +1,7 @@
 #https://www.geeksforgeeks.org/dsa/complete-roadmap-to-learn-dsa-from-scratch/
 # I want to show a queue in the terminal
 # I will build enqueue, dequeue, peek, isEmpty, size
-
+# Queue is a F I F O (First In First Out) Data structure.
 nums = [1,2,3,4,5]
 x = 0
 y = 0
@@ -61,7 +61,7 @@ while True:
     elif step == 5:
         size()
     else:
-        print("error")
+        print("Ending program...")
         break
 
     # A more "Visual" print statement
